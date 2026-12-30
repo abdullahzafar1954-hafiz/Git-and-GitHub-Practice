@@ -1,2 +1,2 @@
 # Git-and-GitHub-Practice
-this is the practice copy of git and github repository
+This is the practice copy of git and github repository for our aict lab.
